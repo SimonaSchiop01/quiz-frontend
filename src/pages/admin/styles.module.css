@@ -1,0 +1,399 @@
+.home {
+  background-color: grey;
+  padding: 10px;
+  height: 100vh;
+}
+.container {
+  height: calc(100vh - 20px);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background-color: white;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: white;
+}
+
+.headerBtns {
+  display: flex;
+  gap: 10px;
+}
+
+.headerBtns button {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border-color: rgb(188, 183, 183);
+  background-color: white;
+}
+
+.headerBtns button:hover {
+  color: white;
+  background-color: rgb(94, 30, 154);
+  cursor: pointer;
+}
+
+.main {
+  background-color: rgb(219, 214, 214);
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  padding: 20px 30px;
+  min-height: 0;
+}
+
+.sectionLeft,
+.questionArea,
+.sectionRight {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.sectionLeft {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.questionArea {
+  flex: 2;
+}
+
+.sectionRight {
+  flex: 1;
+}
+
+.title {
+  padding: 10px 20px;
+  border-bottom: 2px solid rgb(219, 214, 214);
+  font-weight: bold;
+}
+
+.sectionLeft .layout {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  min-height: 0;
+}
+
+.sectionLeft .questionBoxes {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.sectionLeft .questionBox {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background-color: rgb(188, 183, 183);
+  padding: 20px;
+  height: 120px;
+  flex-shrink: 0;
+}
+
+.sectionLeft .questionBoxes::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sectionLeft .questionBoxes::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sectionLeft .questionBoxes::-webkit-scrollbar-thumb {
+  background: rgb(188, 183, 183);
+  border-radius: 10px;
+}
+
+.sectionLeft .questionBoxes::-webkit-scrollbar-thumb:hover {
+  background: rgb(94, 30, 154);
+}
+
+.questionHeader {
+  font-weight: bold;
+}
+
+.addQuestionBtn {
+  padding: 10px;
+  border-radius: 20px;
+  background-color: white;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.addQuestionIcon,
+.addQuestionText {
+  font-weight: bold;
+}
+
+.questionArea {
+  display: flex;
+  flex-direction: column;
+}
+
+.questionArea .layout {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 20px;
+  flex: 1;
+}
+
+.questionArea .questionBox {
+  border: 3px solid rgb(219, 214, 214);
+  border-radius: 10px;
+  overflow: hidden;
+  /* padding: 20px; */
+}
+
+.questionArea textarea {
+  padding: 20px;
+  height: 100%;
+  width: 100%;
+  border: none;
+  outline: none;
+}
+
+.questionArea textarea::-webkit-scrollbar,
+.questionExplanation textarea::-webkit-scrollbar {
+  width: 4px;
+}
+
+.questionArea textarea::-webkit-scrollbar-track,
+.questionExplanation textarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.questionArea textarea::-webkit-scrollbar-thumb,
+.questionExplanation textarea::-webkit-scrollbar-thumb {
+  background: rgb(188, 183, 183);
+  border-radius: 10px;
+}
+
+.questionArea textarea::-webkit-scrollbar-thumb:hover,
+.questionExplanation textarea::-webkit-scrollbar-thumb:hover {
+  background: rgb(94, 30, 154);
+}
+
+.questionArea textarea,
+.questionExplanation textarea {
+  padding-right: 12px; /* spațiu față de scrollbar */
+  cursor: pointer;
+}
+
+.questionImage {
+  background-color: rebeccapurple;
+  border-radius: 10px;
+  padding: 10px 20px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.questionImage button {
+  padding: 6px 12px;
+  border-radius: 5px;
+  background-color: white;
+  cursor: pointer;
+  font-size:12px;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.answer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border: 3px solid rgb(188, 183, 183);
+  border-radius: 5px;
+  gap: 10px;
+}
+
+.answer:hover {
+  cursor: pointer;
+}
+
+.answerLeft {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex: 1;
+}
+
+.answer .circle {
+  height: 25px;
+  width: 25px;
+  background-color: rgb(188, 183, 183);
+  border-radius: 50%;
+  position: relative;
+}
+
+.answer .letter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: bold;
+}
+
+.answer .text {
+  flex: 1;
+}
+
+.answer .text input {
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+.answer label {
+  display: flex;
+  align-items: center;
+}
+
+.questionExplanation {
+  border: 3px solid rgb(219, 214, 214);
+  border-radius: 10px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.questionExplanation textarea {
+  height: 100%;
+  padding: 20px;
+}
+
+.questionExplanation textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: vertical;
+  word-wrap: break-word;
+}
+
+.sectionRight {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: transparent;
+}
+
+.specificationBox,
+.timeLimitBox {
+  background-color: white;
+  border-radius: 10px;
+}
+
+.specificationBox .layout {
+  padding: 20px;
+}
+
+/* .specificationBox .category {
+  display: flex;
+  align-items: center;
+  border: 3px solid rgb(188, 183, 183);
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+.sectionRight select {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 5px 10px;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 5px 40px 5px 10px;
+  appearance: none; /* dezactiveaza stilul nativ */
+  /* -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="black" viewBox="0 0 10 5" xmlns="http://www.w3.org/2000/svg"><path d="M0 0 L5 5 L10 0 Z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 15px center; /* aici ajustezi cât e săgeata de la marginea dreaptă */
+  /* background-size: 10px 5px;
+}  */
+
+.sectionRight select {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 5px 40px 5px 10px;
+  font-size: 16px;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="%23666" viewBox="0 0 10 5" xmlns="http://www.w3.org/2000/svg"><path d="M0 0 L5 5 L10 0 Z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 10px 5px;
+  color: #333;
+  font-weight: 500;
+}
+
+.specificationBox .category {
+  display: flex;
+  align-items: center;
+  border: 3px solid rgb(188, 183, 183);
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: border-color 0.2s;
+}
+
+.specificationBox .category:hover {
+  border-color: rgb(94, 30, 154);
+}
+
+.specificationBox .category:focus-within {
+  border-color: rgb(94, 30, 154);
+}
+
+.timeLimitBox .layout {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.timeCircle {
+  width: 50px;
+  height: 30px;
+  border: 3px solid transparent;
+  border-radius: 15px;
+  background-color: rgb(188, 183, 183);
+  position: relative;
+  cursor: pointer;
+}
+
+.timeCircle:hover {
+  border: 3px solid black;
+}
+
+.timeCircle .text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}

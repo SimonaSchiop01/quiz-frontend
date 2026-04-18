@@ -1,0 +1,241 @@
+.container{
+  height: 100vh; 
+  display: flex;
+  flex-direction: column;
+}
+
+.main{
+  background-color: rgb(219, 214, 214);
+  flex: 1;
+  display: flex;
+  gap:20px;
+  padding:20px 30px;
+}
+
+.sectionLeft, .questionArea, .sectionRight{
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.sectionLeft{
+  flex: 1;
+}
+
+.questionArea{
+  flex: 2;
+}
+
+.sectionRight{
+  flex:1;
+}
+
+.title{
+  padding:10px 20px;
+  border-bottom:2px solid rgb(219, 214, 214);
+  font-weight: bold;
+}
+
+.sectionLeft .layout{
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap:30px;
+}
+
+.question{
+  display: flex;
+  flex-direction: column;
+  gap:15px;
+}
+
+.top{
+  display: flex;
+  justify-content: space-between;
+}
+
+.progressBar{
+  border-bottom: 5px solid rgb(188, 183, 183);
+}
+
+.questionNumbers{
+  display: flex;
+  justify-content: space-between;
+  gap:4px;
+  flex-wrap: wrap;
+}
+
+.questionBalls{
+  width:35px;
+  height: 35px;
+  border-radius: 50%;
+  border:3px solid rgb(188, 183, 183);
+  position: relative;
+}
+
+.questionNumeric{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform: translate(-50%, -50%);
+}
+
+
+.questionArea{
+  display: flex;
+  flex-direction: column;
+}
+
+.questionArea .layout{
+  display: flex;
+  flex-direction: column;
+  padding:20px;
+  gap:20px;
+  flex: 1;
+}
+
+.questionBox{
+  border:3px solid rgb(219, 214, 214);
+  flex:1;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.questionBox textarea{
+  height: 100%;
+  padding: 20px;
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+.answers{
+  display: flex;
+  flex-direction: column;
+  gap:20px;
+}
+
+.answer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border: 3px solid rgb(188, 183, 183);
+  border-radius: 5px;
+}
+
+.answer:hover{
+  cursor:pointer;
+}
+
+.answer .circle{
+  height: 25px;
+  width:25px;
+  background-color: rgb(188, 183, 183);
+  border-radius: 50%;
+  position: relative;
+}
+
+.answer .letter{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform: translate(-50%, -50%);
+  font-weight: bold;
+}
+
+.answerLeft{
+  display: flex;
+  align-items: center;
+  gap:5px;
+}
+
+.answer label{
+  display: flex;
+  align-items: center;
+}
+
+.btns{
+  display: flex;
+  justify-content: space-between;
+}
+
+.btns button{
+  padding:8px 16px;
+  border-radius: 20px;
+  border-color:rgb(188, 183, 183);
+  background-color: white;
+}
+
+.btns button:hover{
+  color:white;
+  background-color: rgb(94, 30, 154);
+  cursor:pointer;
+}
+
+
+.sectionRight{
+  display: flex;
+  flex-direction: column;
+  gap:20px;
+  background-color: transparent;
+}
+
+.quizDetails, .questionTime, .quizTime{
+  background-color: white;
+  border-radius:10px;
+}
+
+.quizDetails .layout{
+  padding:20px;
+}
+
+.quizDetails .category{
+  display: flex;
+  align-items: center;
+  border:3px solid rgb(188, 183, 183);
+  padding:10px 20px;
+  border-radius:20px;
+}
+
+.sectionRight select{
+  flex:1;
+  border:none;
+  outline: none;
+  padding: 5px 10px;    
+  font-size: 16px;          
+  cursor: pointer;
+  padding: 5px 40px 5px 10px; 
+  appearance: none;        /* dezactiveaza stilul nativ */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="black" viewBox="0 0 10 5" xmlns="http://www.w3.org/2000/svg"><path d="M0 0 L5 5 L10 0 Z"/></svg>'); 
+  background-repeat: no-repeat;
+  background-position: right 15px center; /* aici ajustezi cât e săgeata de la marginea dreaptă */
+  background-size: 10px 5px;
+}
+
+.questionTime, .quizTime{
+  /* border:3px solid rgb(188, 183, 183); */
+}
+
+.questionTime .layout{
+  padding: 20px;
+}
+
+.quizTime .layout{
+  padding: 20px;
+}
+
+.timeLeft{
+  border:3px solid rgb(188, 183, 183);
+  border-radius: 10px;
+  padding:20px;
+}
+
+.timeNumber{
+  font-size:40px;
+  font-weight: bold;
+  text-align:center;
+}
+
